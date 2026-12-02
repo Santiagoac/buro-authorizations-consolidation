@@ -1,0 +1,34 @@
+# Datos con PII o de la empresa: nunca al repo
+insumos/
+salida/
+privado/
+config.yaml
+.secrets/
+*.xlsx
+*.csv
+*.zip
+*.pdf
+*.docx
+*.sqlite
+*.sqlite-journal
+!tests/fixtures/**
+
+# Logo, firmas y plantillas de cada empresa (se configuran en la app)
+assets/*
+!assets/.gitkeep
+plantillas/*
+!plantillas/.gitkeep
+
+# Imágenes: solo el logo ficticio de las pruebas
+*.png
+*.jpg
+*.jpeg
+!tests/logo_prueba.png
+
+# Entorno
+.venv/
+.cache/
+__pycache__/
+.pytest_cache/
+.DS_Store
+.claude/settings.local.json

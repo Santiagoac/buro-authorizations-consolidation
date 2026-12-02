@@ -1,0 +1,34 @@
+# Configuración ficticia para las pruebas. Nada aquí es real.
+empresa:
+  nombre: Empresa Ficticia SA de CV
+  logo: logo_prueba.png
+  ciudad: Ciudad de Prueba, Estado
+destinatario:
+- Control y Gestión de Autorizaciones
+- Trans Union de México, S.A. S.I.C.
+- Dun and Bradstreet, S.A. S.I.C.
+destinatario_pf:
+- Analista Ficticio PF
+- Control y Gestión de Autorizaciones
+- Trans Union de México, S.A. S.I.C.
+no_comprobada:
+  destinatario_pf:
+  - Lic. Persona Ficticia
+  - Director Comercial
+  - Trans Unión de México SA de SIC.
+firmantes:
+  rep:
+    nombre: Persona Facultada Ficticia
+    puesto: Representante Legal
+    firma: null
+carta:
+  firmante: rep
+  vobo: rep
+claves:
+  FF00000003: prospector_pf
+  FF00000001: informe_pf
+  CM00000001: pm
+correo:
+  PF: {para: [analista.pf@ejemplo.com], cc: [], saludo: Ana}
+  PM: {para: [analista.pm@ejemplo.com], cc: [], saludo: Pedro}
+  firma: Persona Ficticia

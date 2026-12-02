@@ -1,0 +1,27 @@
+# Copia este archivo como config.yaml (o llénalo desde la app en ⚙️ Configuración).
+# config.yaml NO se sube al repositorio: trae datos de tu empresa.
+empresa:
+  nombre: Mi Empresa SAPI de CV        # como va en la carta
+  logo: assets/logo.png                # hoja membretada (opcional)
+  ciudad: Ciudad de México             # lugar de emisión de la carta
+destinatario:                          # carta NIP; lo confirma Buró
+- Control y Gestión de Autorizaciones
+- Trans Union de México, S.A. S.I.C.
+- Dun and Bradstreet, S.A. S.I.C.
+destinatario_pf: []                    # si Buró PF pide otro destinatario, va aquí
+firmantes:
+  rep:
+    nombre: Nombre Apellido Apellido   # representante legal / persona facultada
+    puesto: Director General
+    firma: null                        # se dibuja en la app (✍️ Firmar aquí)
+carta:
+  firmante: rep                        # Atentamente
+  vobo: rep                            # Vo.Bo.
+claves:                                # credenciales de Buró → producto
+  FF00000001: informe_pf               # Reporte de Crédito persona física
+  FF00000003: prospector_pf            # Prospector
+  CM00000001: pm                       # Buró Empresas (persona moral)
+correo:
+  PF: {para: [analista@burodecredito.com.mx], cc: [], saludo: Nombre}
+  PM: {para: [analista@buroempresas.com], cc: [], saludo: Nombre}
+  firma: Tu Nombre
